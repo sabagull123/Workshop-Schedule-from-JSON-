@@ -1,0 +1,96 @@
+{
+  "days": [
+    {
+      "id": "day1",
+      "label": "Day 1",
+      "date": "2027-04-12"
+    },
+    {
+      "id": "day2",
+      "label": "Day 2",
+      "date": "2027-04-13"
+    }
+  ],
+  "workshops": [
+    {
+      "day": "day1",
+      "time": "09:00",
+      "end": "10:30",
+      "title": "Semantic HTML and Accessibility",
+      "topic": "Front end",
+      "level": "Beginner",
+      "format": "Guided lab",
+      "description": "Structure pages with meaningful elements and check them with a keyboard."
+    },
+    {
+      "day": "day1",
+      "time": "10:45",
+      "end": "12:15",
+      "title": "Responsive Layouts with Tailwind CSS",
+      "topic": "Front end",
+      "level": "Beginner",
+      "format": "Guided lab",
+      "description": "Build mobile-first layouts with utility classes, grid and flexbox."
+    },
+    {
+      "day": "day1",
+      "time": "13:15",
+      "end": "14:45",
+      "title": "Modern JavaScript Essentials",
+      "topic": "JavaScript",
+      "level": "Intermediate",
+      "format": "Live coding",
+      "description": "Practise modules, array methods and DOM events in a small interface."
+    },
+    {
+      "day": "day1",
+      "time": "15:00",
+      "end": "16:30",
+      "title": "Working with APIs and Fetch",
+      "topic": "JavaScript",
+      "level": "Intermediate",
+      "format": "Guided lab",
+      "description": "Request JSON data and handle loading, empty and failure states."
+    },
+    {
+      "day": "day2",
+      "time": "09:00",
+      "end": "10:30",
+      "title": "Git for Team Collaboration",
+      "topic": "Workflow",
+      "level": "Beginner",
+      "format": "Team exercise",
+      "description": "Work with branches, pull requests, code review and merge conflicts."
+    },
+    {
+      "day": "day2",
+      "time": "10:45",
+      "end": "12:15",
+      "title": "Building REST APIs with Node.js",
+      "topic": "Back end",
+      "level": "Intermediate",
+      "format": "Live coding",
+      "description": "Design routes, validate input and return consistent error responses."
+    },
+    {
+      "day": "day2",
+      "time": "13:15",
+      "end": "14:45",
+      "title": "Testing and Debugging",
+      "topic": "Quality",
+      "level": "Intermediate",
+      "format": "Guided lab",
+      "description": "Trace faults with browser tools and write focused automated tests."
+    },
+    {
+      "day": "day2",
+      "time": "15:00",
+      "end": "16:30",
+      "title": "Performance and Deployment",
+      "topic": "Deployment",
+      "level": "Intermediate",
+      "format": "Project session",
+      "description": "Measure page speed, prepare a production build and publish it."
+    }
+  ]
+}
